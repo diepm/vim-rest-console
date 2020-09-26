@@ -787,9 +787,7 @@ function! s:RunQuery(start, end)
     " NOTE: If doest work swap these  
     " call add(outputInfo['outputChunks'], output)
     call add(outputInfo['outputChunks'], system(curlCmd . request.pipe))
-
     if shouldShowCommand
-      " call add(outputInfo['commands'], system(curlCmd . '| jq .'))
       call add(outputInfo['commands'], curlCmd)
     endif
 
