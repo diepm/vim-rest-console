@@ -747,6 +747,8 @@ function! s:RunQuery(start, end)
       return
     endif
 
+    let g:_vrc_request_path = request.requestPath
+
     let [curlCmd, curlOpts] = s:GetCurlCommand(request)
     if shouldDebug
       echom '[Debug] Command: ' . curlCmd
